@@ -29,7 +29,7 @@ My work combines **deep learning**, **computer vision**, **geometric learning**,
 
 <!-- SCHOLAR_STATS_START -->
 
-📚 **Citations:** **3334**
+📚 **Citations:** **3342**
 
 📈 **h-index:** **23**
 
